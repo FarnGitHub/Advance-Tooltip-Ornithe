@@ -1,0 +1,4 @@
+v1	named	intermediary
+FIELD	farn/AdvanceTooltip/mixin/InventoryMenuScreenMixin	I	backgroundWidth	f_7488786
+FIELD	farn/AdvanceTooltip/mixin/InventoryMenuScreenMixin	I	backgroundHeight	f_0522058
+METHOD	farn/AdvanceTooltip/mixin/InventoryMenuScreenMixin	(II)Lnet/minecraft/inventory/slot/InventorySlot;	getHoveredSlot	m_7721142

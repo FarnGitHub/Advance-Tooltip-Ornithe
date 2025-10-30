@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "farn/AdvanceTooltip/mixin/GuiElementAccessor": {
+      "fillGradient": "m_9889399(IIIIII)V"
+    },
+    "farn/AdvanceTooltip/mixin/InventoryMenuScreenMixin": {
+      "Lnet/minecraft/client/gui/screen/inventory/menu/InventoryMenuScreen;drawForeground()V": "Lnet/minecraft/unmapped/C_9639106;m_5696373()V",
+      "Lnet/minecraft/inventory/slot/InventorySlot;hasStack()Z": "Lnet/minecraft/unmapped/C_2711798;m_1942398()Z",
+      "render": "Lnet/minecraft/unmapped/C_9639106;m_7261014(IIF)V"
+    },
+    "farn/AdvanceTooltip/mixin/TextFieldWidgetAccessor": {
+      "x": "f_2565579:I",
+      "y": "f_8286097:I"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "farn/AdvanceTooltip/mixin/GuiElementAccessor": {
+        "fillGradient": "m_9889399(IIIIII)V"
+      },
+      "farn/AdvanceTooltip/mixin/InventoryMenuScreenMixin": {
+        "Lnet/minecraft/client/gui/screen/inventory/menu/InventoryMenuScreen;drawForeground()V": "Lnet/minecraft/unmapped/C_9639106;m_5696373()V",
+        "Lnet/minecraft/inventory/slot/InventorySlot;hasStack()Z": "Lnet/minecraft/unmapped/C_2711798;m_1942398()Z",
+        "render": "Lnet/minecraft/unmapped/C_9639106;m_7261014(IIF)V"
+      },
+      "farn/AdvanceTooltip/mixin/TextFieldWidgetAccessor": {
+        "x": "f_2565579:I",
+        "y": "f_8286097:I"
+      }
+    }
+  }
+}

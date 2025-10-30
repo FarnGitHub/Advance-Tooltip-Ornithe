@@ -1,0 +1,22 @@
+[18:33:04] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft Beta 1.7.3 with Fabric Loader 0.16.14
+[18:33:04] [ForkJoinPool-1-worker-1/WARN] (FabricLoader/Metadata) Mod advancetooltipplus uses the version V7-Ornithe-2+mcb1.7.3 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'V7'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[18:33:04] [main/INFO] (FabricLoader) Loading 13 mods:
+	- advancetooltipplus V7-Ornithe-2+mcb1.7.3
+	- fabricloader 0.16.14
+	- java 21
+	- minecraft 1.0.0-beta.7.3
+	- mixinextras 0.4.1
+	- modmenu 0.3.1+mcb1.7.3
+	- osl-branding 0.3.2+client-mca1.2.2-1624-mc12w17a
+	- osl-config 0.5.2+client-mcb1.3-1750-mcb1.7.3
+	- osl-core 0.6.0
+	- osl-entrypoints 0.4.3+client-mca1.0.6-mc12w30e
+	- osl-lifecycle-events 0.5.6+client-mcb1.3-1750-mcb1.7.3
+	- osl-networking 0.8.0+client-mcb1.5-mc11w48a
+	- osl-resource-loader 0.5.4+client-mca1.2.2-1624-mc11w48a
+[18:33:04] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/farn/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/6a12aacc794f1078458433116e9ed42c1cc98096/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[18:33:04] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[18:33:04] [AWT-EventQueue-0/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[18:33:05] [AWT-EventQueue-0/INFO] (Mod Menu/Update Checker) Checking mod updates...
+[18:33:05] [ModMenu/Update Checker/Fabric Loader/INFO] (Mod Menu/Update Checker) Update available for 'fabricloader@0.16.14'
+[18:33:13] [Minecraft main thread/WARN] (Mod Menu | FabricMod) Warning! Mod advancetooltipplus has a broken icon, loading default icon

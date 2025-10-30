@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="1.8" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Advance-Tooltip-Ornithe-main" options="-AoutRefMapFile=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\classes\java\main\advance_tooltip_plus-client-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\loom-cache\mixin-map-loom.mappings.b1_7_3.layered+hash.3736376-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\farn\.gradle\caches\fabric-loom\b1.7.3\loom.mappings.b1_7_3.layered+hash.3736376-v2\mappings.tiny" />
+      <module name="Advance-Tooltip-Ornithe-main.main" options="-AoutRefMapFile=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\classes\java\main\advance_tooltip_plus-client-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\loom-cache\mixin-map-loom.mappings.b1_7_3.layered+hash.3736376-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\farn\.gradle\caches\fabric-loom\b1.7.3\loom.mappings.b1_7_3.layered+hash.3736376-v2\mappings.tiny" />
+      <module name="Advance-Tooltip-Ornithe-main.test" options="-AoutRefMapFile=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\classes\java\test\test-advance_tooltip_plus-client-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\workspace\Gradle\Advance-Tooltip-Ornithe-main\build\loom-cache\mixin-map-loom.mappings.b1_7_3.layered+hash.3736376-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\farn\.gradle\caches\fabric-loom\b1.7.3\loom.mappings.b1_7_3.layered+hash.3736376-v2\mappings.tiny" />
+    </option>
+  </component>
+</project>
